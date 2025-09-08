@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="POM_java_Generics">
+    <test name="POMJavaGenerics">
+        <classes>
+            <class name="com.qa.hubspot.tests.LoginTest">
+                <methods>
+                    <include name="verifyLoginPageTitleTest"/>
+                    <include name="verifyLoginTest"/>
+                </methods>
+            </class>
+            <class name="com.qa.hubspot.tests.HomeTest">
+                <methods>
+                    <include name="verifyTheHomePageTitleTest"/>
+                    <include name="verifyTheHomePageHeaderTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
